@@ -1,5 +1,5 @@
 {
-  "odometer": 9230,
+  "odometer": 10005,
   "sessions": [
     {
       "date": "2026-06-23",
@@ -784,6 +784,62 @@
       "network": "BESCOM",
       "chargerKw": 7.4,
       "free": true
+    },
+    {
+      "date": "2026-11-28",
+      "time": "20:42",
+      "displayName": "Gateway Mangaluru, Old Port Rd",
+      "type": "fast",
+      "startSoc": 17,
+      "endSoc": 98,
+      "energy": 30.08,
+      "cost": 631.68,
+      "rate": "₹21.00/kWh",
+      "network": "Tata.ev",
+      "chargerKw": 60,
+      "free": false
+    },
+    {
+      "date": "2026-11-29",
+      "time": "17:38",
+      "displayName": "Hassan | Hotel Sky Birds (Zeon)",
+      "type": "fast",
+      "startSoc": 55,
+      "endSoc": 84,
+      "energy": 12.37,
+      "cost": 334.26,
+      "rate": "₹22.90/kWh + 18% GST (9% CGST + 9% SGST)",
+      "network": "Zeon",
+      "chargerKw": 200,
+      "free": false
+    },
+    {
+      "date": "2026-12-02",
+      "time": "10:41",
+      "displayName": "SAP Whitefield Office Charging",
+      "type": "slow",
+      "startSoc": 7,
+      "endSoc": 100,
+      "energy": 32.55,
+      "cost": 281.56,
+      "rate": "₹8.65/kWh",
+      "network": "BESCOM",
+      "chargerKw": 7.4,
+      "free": true
+    },
+    {
+      "date": "2026-12-13",
+      "time": "00:33",
+      "displayName": "BESCOM Home Slow Charging",
+      "type": "slow",
+      "startSoc": 8,
+      "endSoc": 87,
+      "energy": 27.65,
+      "cost": 239.17,
+      "rate": "₹8.65/kWh (BESCOM Tariff)",
+      "network": "BESCOM",
+      "chargerKw": 3.3,
+      "free": false
     }
   ]
 }
